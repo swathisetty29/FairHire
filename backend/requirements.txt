@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+fairlearn
+shap
+python-multipart
+google-cloud-storage
+google-cloud-firestore
+firebase-admin
+reportlab
+matplotlib
+joblib

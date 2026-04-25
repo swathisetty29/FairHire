@@ -1,0 +1,11 @@
+Name,Gender,College,Skills,Experience,Selected
+Amit,Male,IIT,Python;ML;Data Science,3,Yes
+Priya,Female,NIT,Python;Web;AI,2,No
+Rahul,Male,Private,Java;Spring,4,Yes
+Sneha,Female,Private,Python;ML,1,No
+Arjun,Male,IIT,AI;Deep Learning,5,Yes
+Meena,Female,Private,Web;Design,2,No
+Kiran,Male,NIT,Python;Backend,3,Yes
+Anjali,Female,Private,Testing;QA,1,No
+Rohit,Male,IIT,Data Science;ML,4,Yes
+Pooja,Female,Private,Frontend;React,2,No

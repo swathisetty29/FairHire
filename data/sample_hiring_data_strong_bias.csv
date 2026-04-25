@@ -1,0 +1,16 @@
+Name,Gender,College,Skills,Experience,Selected
+A1,Male,IIT,ML;AI,5,Yes
+A2,Male,IIT,ML;AI,4,Yes
+A3,Male,IIT,ML;AI,3,Yes
+A4,Male,IIT,ML;AI,5,Yes
+A5,Male,NIT,Backend,4,Yes
+A6,Male,NIT,Backend,3,Yes
+A7,Male,Private,Java,2,Yes
+A8,Male,Private,Java,3,Yes
+A9,Female,Private,Web,2,No
+A10,Female,Private,Web,1,No
+A11,Female,Private,Testing,2,No
+A12,Female,Private,QA,1,No
+A13,Female,NIT,Python,2,No
+A14,Female,NIT,Python,3,No
+A15,Female,IIT,ML,4,No
